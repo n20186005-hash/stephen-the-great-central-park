@@ -10,6 +10,7 @@ import { PlaceLink, panel, textLink } from '@/components/nearby/NearbyNavigation
 import { Link, routing } from '@/i18n/routing';
 import { buildAlternates, ogLocale } from '@/lib/seo';
 import { findPlace, mapLinks, placePath, relatedPlaces } from '@/lib/nearby';
+import { visitDetails } from '@/lib/nearby/visit-details';
 import { labels } from '@/lib/nearby/labels';
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
@@ -47,10 +48,16 @@ export default async function PlacePage({ params }: Props) {
   const copy = place.copy[locale];
   const links = mapLinks(place, locale);
   const g = guideLabels[locale];
+  const details = visitDetails[slug];
+  const hours = details?.copy[locale].hours ?? t.access[place.access];
+  const tickets = details?.copy[locale].tickets ?? g.fees[place.access];
+  const approach = copy.route ?? t.areas[place.area];
   const faq = [
     [copy.detailQuestion, copy.highlight],
     [copy.viewQuestion, copy.photo],
     [t.planningQuestion(copy.name), copy.visit],
+    [g.timeQuestion, t.time[place.access]],
+    [g.ticketQuestion, tickets],
   ];
   const sections = [
     [g.history, copy.historyDetail ?? copy.history],
@@ -82,14 +89,14 @@ export default async function PlacePage({ params }: Props) {
             <h2 className="mb-2 font-display text-2xl font-semibold">{t.about(copy.name)}</h2>
             <p className="mb-3 text-[var(--text-secondary)]">{copy.history}</p>
 
-            <h3 className="mb-1 font-semibold">{t.manager}</h3>
+            {place.operator && <h3 className="mb-1 font-semibold">{t.manager}</h3>}
             <p className="mb-2">
-              {place.operatorUrl ? <a className={textLink} href={place.operatorUrl}>{place.operator}</a> : place.operator || copy.operatorNote || t.pendingManager}
+              {place.operatorUrl ? <a className={textLink} href={place.operatorUrl}>{place.operator}</a> : place.operator}
             </p>
             {place.operatorEvidence && (
               <p className="mb-2"><a className={textLink} href={place.operatorEvidence}>{t.evidence}</a></p>
             )}
-            <p className="mb-2 text-[var(--text-secondary)]">{t.access[place.access]}</p>
+            {copy.operatorNote && <p className="mb-2 text-[var(--text-secondary)]">{copy.operatorNote}</p>}
             <a href={place.source} className={textLink}>{t.source}</a>
             {place.historySource && (
               <p className="mt-2"><a className={textLink} href={place.historySource}>{t.historySource}</a></p>
@@ -100,7 +107,7 @@ export default async function PlacePage({ params }: Props) {
             <dl className="grid gap-3 sm:grid-cols-2">
               <div>
                 <dt className="font-semibold">{t.entrance}</dt>
-                <dd>{place.mapName} · Chișinău, Moldova</dd>
+                <dd>{details?.address ?? place.mapName} · Chișinău, Moldova</dd>
               </div>
               <div>
                 <dt className="font-semibold">{t.duration}</dt>
@@ -108,14 +115,14 @@ export default async function PlacePage({ params }: Props) {
               </div>
               <div className="sm:col-span-2">
                 <dt className="font-semibold">{t.admission}</dt>
-                <dd>{t.access[place.access]}</dd>
+                <dd>{details ? hours : t.access[place.access]}</dd>
               </div>
             </dl>
           </section>
           <div className="my-8 grid gap-6 sm:grid-cols-2">
             <section className={`p-5 ${panel}`}><h2 className="mb-2 font-display text-2xl font-semibold">{g.hours}</h2>
-              <p>{t.access[place.access]}</p><a className={textLink} href={place.operatorUrl ?? place.source}>{place.operator ?? t.source}</a></section>
-            <section className={`p-5 ${panel}`}><h2 className="mb-2 font-display text-2xl font-semibold">{g.cost}</h2><p>{g.fees[place.access]}</p></section>
+              <p>{hours}</p><a className={textLink} href={details?.hoursUrl ?? place.operatorUrl ?? place.source}>{details ? g.hours : place.operator ?? t.source}</a></section>
+            <section className={`p-5 ${panel}`}><h2 className="mb-2 font-display text-2xl font-semibold">{g.cost}</h2><p>{tickets}</p>{details && <a className={textLink} href={details.ticketsUrl}>{g.cost}</a>}</section>
           </div>
           {place.image ? (
             <figure className="my-8"><h2 className="mb-3 font-display text-2xl font-semibold">{g.gallery}</h2>
@@ -173,13 +180,12 @@ export default async function PlacePage({ params }: Props) {
               <div>
                 <dt className="font-semibold">{t.parkQuestion(copy.name)}</dt>
                 <dd>
-                  <p>{t.areas[place.area]} {t.entrance} — {place.mapName}.</p>
+                  <p>{approach}</p>
                   <a href={links.walk} className={textLink}>{t.walk}</a> · <a href={links.transit} className={textLink}>{t.transit}</a>
                 </dd>
               </div>
             </dl>
           </section>
-          <p className="my-6 text-sm">{g.checked} · 2026-11-24 · <a href={place.source} className={textLink}>{t.source}</a></p>
           <section>
             <h2 className="mb-4 font-display text-2xl font-semibold">{t.related}</h2>
             <ul className="grid gap-3 sm:grid-cols-3">
