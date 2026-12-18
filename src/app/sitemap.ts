@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { routing } from '@/i18n/routing';
 import { NEARBY_PATH, placePath, places } from '@/lib/nearby';
-import { buildAlternates, TOPIC_PATHS } from '@/lib/seo';
+import { BASE_URL, buildAlternates, TOPIC_PATHS, TURKISH_CITY_GUIDE } from '@/lib/seo';
 
 const locales = routing.locales as readonly string[];
 
@@ -20,6 +20,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       });
     }
   }
+
+  entries.push({
+    url: BASE_URL + TURKISH_CITY_GUIDE,
+    alternates: { languages: buildAlternates(TOPIC_PATHS.thingsToDo, 'en').languages },
+  });
 
   return entries;
 }

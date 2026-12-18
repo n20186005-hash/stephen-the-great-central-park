@@ -1,6 +1,6 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Link, routing } from '@/i18n/routing';
-import { buildAlternates, BASE_URL, TOPIC_PATHS } from '@/lib/seo';
+import { buildAlternates, BASE_URL, TOPIC_PATHS, TURKISH_CITY_GUIDE } from '@/lib/seo';
 import { hasLocale } from 'next-intl';
 import { notFound } from 'next/navigation';
 import { labels } from '@/lib/nearby/labels';
@@ -106,6 +106,12 @@ export default async function TopicPage({
 
           {(topicKey === 'parkMap' || topicKey === 'thingsToDo') && (
             <a href={PARK_MAP} className={`mb-8 inline-block ${textLink}`}>{labelsForLocale.showMap}</a>
+          )}
+
+          {topicKey === 'thingsToDo' && (
+            <a href={TURKISH_CITY_GUIDE} lang="tr" hrefLang="tr" className={`mb-8 ms-5 inline-block ${textLink}`}>
+              Türkçe
+            </a>
           )}
 
           <div className="space-y-10">

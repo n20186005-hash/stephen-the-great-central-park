@@ -9,6 +9,8 @@ export const TOPIC_PATHS = {
   parkMap: '/park-map',
 } as const;
 
+export const TURKISH_CITY_GUIDE = '/tr/kisinev-gezilecek-yerler';
+
 const locales = routing.locales as readonly string[];
 
 function localize(path: string, locale: string): string {
@@ -33,6 +35,7 @@ export function buildAlternates(path: string, locale: string) {
   for (const loc of locales) {
     languages[loc] = fullUrl(path, loc);
   }
+  if (path === TOPIC_PATHS.thingsToDo) languages.tr = BASE_URL + TURKISH_CITY_GUIDE;
   languages['x-default'] = fullUrl(path, 'en');
   return { canonical, languages };
 }
