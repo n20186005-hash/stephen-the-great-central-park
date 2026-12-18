@@ -352,22 +352,86 @@
     "subtitle": "Guías prácticas sobre el parque y la ciudad que lo rodea."
   },
   "topics": {
+    "alley": {
+      "title": "Paseo de los Clásicos de Chisináu | Bustos del parque central",
+      "highlight": "Busca al narrador Ion Creangă y al historiador Dimitrie Cantemir en el parque de Esteban el Grande. Ambos bustos son anteriores a la apertura del paseo en 1958.",
+      "question": "¿Por qué hay bustos anteriores a la inauguración del paseo?",
+      "answer": "Los de Creangă y Cantemir se instalaron en 1957. El paseo se inauguró en 1958 con doce bustos. El de Pushkin data de 1885."
+    },
     "thingsToDo": {
-      "title": "Qué hacer en Chișinău",
-      "description": "Guía práctica de viaje por Chișinău: principales atracciones, parques, museos, catedrales, mercados y experiencias de vino en la capital de Moldavia.",
-      "intro": "Chișinău, la capital de Moldavia, es una ciudad compacta y caminable construida en torno a bulevares verdes y arquitectura de la época soviética. La mayoría de los visitantes se alojan en el centro, donde el Parque Central Esteban el Grande ocupa el corazón de la ciudad. Desde aquí se llega a pie o con un corto trayecto en trolebús a museos, catedrales, mercados y bares de vino.",
+      "title": "Qué ver en Chisináu a pie | Del parque central a la catedral",
+      "description": "Recorre el Paseo de los Clásicos en el parque de Esteban el Grande y sigue hasta el Arco del Triunfo y la catedral. Elige entre un museo y un paseo junto al lago.",
+      "intro": "Empieza en la estatua de bronce de Esteban el Grande junto al bulevar. Entra en el parque para recorrer el Paseo de los Clásicos y vuelve a la estatua. Al acercarte al Arco del Triunfo verás el campanario de la catedral a través del arco.",
       "sections": [
-        { "id": "parks", "title": "Parques y zonas verdes", "content": "Compara los senderos junto al lago en Valea Morilor con la colección de árboles de Dendrarium y los lagos de La Izvor. Consulta el acceso de cada parque por separado." },
-        { "id": "museums", "title": "Museos e historia", "content": "El Museo Nacional de Historia está en la calle 31 August 1989. Compara sus salas con las colecciones del Museo Nacional de Etnografía e Historia Natural y la Casa Museo de Pushkin." },
-        { "id": "cathedrals", "title": "Catedrales y monasterios", "content": "La Catedral de la Natividad y su campanario dominan la plaza central, mientras que los monasterios de Căpriana y Hîncu permiten excursiones de medio día fuera de la ciudad para los amantes del patrimonio ortodoxo." },
-        { "id": "markets", "title": "Mercados y comida", "content": "El Mercado Central (Piața Centrală) es el lugar para probar productos locales, plăcinte (empanadas), quesos y aguardiente. Complétalo con un paseo por el tramo peatonal del Bulevar Ștefan cel Mare, lleno de cafés y vida urbana." },
-        { "id": "wine", "title": "Experiencias de vino", "content": "Moldavia es uno de los grandes países vitivinícolas. Bodegas subterráneas como Cricova y Milestii Mici se visitan en tours guiados desde Chișinău, y muchos bares de vino de la ciudad sirven variedades autóctonas como Fetească Neagră y Rară Neagră." }
+        {
+          "id": "parks",
+          "title": "Parques y zonas verdes",
+          "content": "Compara los senderos junto al lago en Valea Morilor con la colección de árboles de Dendrarium y los lagos de La Izvor. Consulta el acceso de cada parque por separado."
+        },
+        {
+          "id": "museums",
+          "title": "Museos e historia",
+          "content": "El Museo Nacional de Historia está en la calle 31 August 1989. Compara sus salas con las colecciones del Museo Nacional de Etnografía e Historia Natural y la Casa Museo de Pushkin."
+        },
+        {
+          "id": "cathedrals",
+          "title": "Catedrales y monasterios",
+          "content": "La Catedral de la Natividad y su campanario dominan la plaza central, mientras que los monasterios de Căpriana y Hîncu permiten excursiones de medio día fuera de la ciudad para los amantes del patrimonio ortodoxo."
+        },
+        {
+          "id": "markets",
+          "title": "Mercados y comida",
+          "content": "El Mercado Central (Piața Centrală) es el lugar para probar productos locales, plăcinte (empanadas), quesos y aguardiente."
+        },
+        {
+          "id": "wine",
+          "title": "Experiencias de vino",
+          "content": "Moldavia es uno de los grandes países vitivinícolas. Bodegas subterráneas como Cricova y Milestii Mici se visitan en tours guiados desde Chișinău, y muchos bares de vino de la ciudad sirven variedades autóctonas como Fetească Neagră y Rară Neagră."
+        }
       ],
       "relatedTitle": "Más guías",
       "related": [
-        { "title": "Parque Central Esteban el Grande — Mapa y entradas", "desc": "Entradas, rutas a pie y cómo llegar al parque.", "href": "/park-map" },
-        { "title": "Parques en Chișinău", "desc": "Compara los principales parques de la ciudad.", "href": "/parks-in-chisinau" },
-        { "title": "Historia del parque", "desc": "Cómo se creó el parque más antiguo de Chișinău.", "href": "/park-history" }
+        {
+          "title": "Parque Central Esteban el Grande — Mapa y entradas",
+          "desc": "Entradas, rutas a pie y cómo llegar al parque.",
+          "href": "/park-map"
+        },
+        {
+          "title": "Parques en Chișinău",
+          "desc": "Compara los principales parques de la ciudad.",
+          "href": "/parks-in-chisinau"
+        },
+        {
+          "title": "Historia del parque",
+          "desc": "Cómo se creó el parque más antiguo de Chișinău.",
+          "href": "/park-history"
+        }
+      ],
+      "faq": [
+        [
+          "¿Por dónde empiezo si solo tengo una hora?",
+          "Dedica unos 20 minutos al parque y reserva el resto para cruzar y recorrer la plaza de la catedral. Si llegas primero al arco, haz la ruta al revés y termina en un banco del parque."
+        ],
+        [
+          "¿Están la catedral y los bustos en el mismo parque?",
+          "Son dos zonas verdes distintas. Busca Aleea Clasicilor en el mapa para ver los bustos y Parcul Catedralei para llegar a la iglesia. Usa los pasos de peatones señalizados."
+        ],
+        [
+          "¿En qué me fijo al llegar al arco?",
+          "Desde la acera, busca el punto donde el arco enmarca el campanario. Camina hacia la torre y mira atrás para ver cómo el arco señala la entrada al conjunto."
+        ],
+        [
+          "¿Qué puedo ver si la catedral está cerrada?",
+          "Desde la plaza se distinguen la cúpula y el campanario separado de la iglesia. Si se celebra un oficio, deja la visita al interior para más tarde."
+        ],
+        [
+          "¿Dónde puedo refugiarme si llueve?",
+          "El Museo Nacional de Historia de Moldavia está en la calle 31 August 1989. Comprueba el horario y la hora de la última entrada antes de salir del parque."
+        ],
+        [
+          "¿Puedo visitar también una bodega esa mañana?",
+          "Parte de la hora de la visita reservada y calcula el traslado de ida y vuelta. Si queda poco tiempo, recorre solo el parque y deja el lago para otro día."
+        ]
       ]
     },
     "parks": {

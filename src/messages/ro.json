@@ -351,22 +351,86 @@
     "subtitle": "Ghiduri practice despre parc și orașul din jurul său."
   },
   "topics": {
+    "alley": {
+      "title": "Aleea Clasicilor din Chișinău | Busturile din Grădina Publică",
+      "highlight": "Caută busturile povestitorului Ion Creangă și istoricului Dimitrie Cantemir în Grădina Publică Ștefan cel Mare. Ambele sunt mai vechi decât aleea inaugurată în 1958.",
+      "question": "De ce unele busturi sunt mai vechi decât aleea?",
+      "answer": "Busturile lui Creangă și Cantemir au fost instalate în 1957. Aleea a fost inaugurată în 1958 cu douăsprezece busturi. Cel al lui Pușkin datează din 1885."
+    },
     "thingsToDo": {
-      "title": "Obiective Turistice în Chișinău",
-      "description": "Ghid practic de călătorie în Chișinău: principalele atracții, parcuri, muzee, catedrale, piețe și experiențe cu vin în capitala Moldovei.",
-      "intro": "Chișinău, capitala Moldovei, este un oraș compact și prietenos cu pietonii, construit în jurul unor bulevarde verzi și unei arhitecturi de epocă sovietică. Cei mai mulți vizitatori se cazează în centru, acolo unde Grădina Publică Ștefan cel Mare ocupă inima orașului. De aici poți ajunge pe jos sau cu un scurt traseu de troleibuz la muzee, catedrale, piețe și baruri de vin.",
+      "title": "Obiective turistice în Chișinău la pas, de la parc la Catedrală",
+      "description": "Descoperă Aleea Clasicilor din Grădina Publică Ștefan cel Mare, apoi mergi la Arcul de Triumf și la Catedrală. Alege o oprire la muzeu sau pe malul lacului.",
+      "intro": "Pornește de la statuia lui Ștefan cel Mare de pe bulevard. Intră în Grădina Publică, caută Aleea Clasicilor și revino la statuie. Îndreaptă-te apoi spre Arcul de Triumf. Prin deschiderea lui se vede clopotnița Catedralei.",
       "sections": [
-        { "id": "parks", "title": "Parcuri și spații verzi", "content": "Compară aleile de lângă lac din Valea Morilor cu arborii din Dendrariu și cu lacurile din Parcul La Izvor. Verifică separat condițiile de acces." },
-        { "id": "museums", "title": "Muzee și istorie", "content": "Muzeul Național de Istorie este pe strada 31 August 1989. Compară galeriile istorice cu colecțiile Muzeului Național de Etnografie și Istorie Naturală și ale Casei-muzeu Pușkin." },
-        { "id": "cathedrals", "title": "Catedrale și mănăstiri", "content": "Catedrala Nașterea Domnului și clopotnița sa domină piața centrală, în timp ce mănăstirile Căpriana și Hîncu fac excursii ușoare de o jumătate de zi în afara orașului pentru iubitorii patrimoniului ortodox." },
-        { "id": "markets", "title": "Piețe și mâncare", "content": "Piața Centrală este locul unde poți gusta produse locale, plăcinte, brânzeturi și rachiu. Completează cu o plimbare pe porțiunea pietonală a Bulevardului Ștefan cel Mare, plină de cafenele și viață urbană." },
-        { "id": "wine", "title": "Experiențe cu vin", "content": "Moldova este una dintre marile țări ale vinului. Cramele subterane precum Cricova și Mileștii Mici pot fi vizitate în tururi ghidate din Chișinău, iar multe baruri de vin din oraș servesc soiuri autohtone precum Fetească Neagră și Rară Neagră." }
+        {
+          "id": "parks",
+          "title": "Parcuri și spații verzi",
+          "content": "Compară aleile de lângă lac din Valea Morilor cu arborii din Dendrariu și cu lacurile din Parcul La Izvor. Verifică separat condițiile de acces."
+        },
+        {
+          "id": "museums",
+          "title": "Muzee și istorie",
+          "content": "Muzeul Național de Istorie este pe strada 31 August 1989. Compară galeriile istorice cu colecțiile Muzeului Național de Etnografie și Istorie Naturală și ale Casei-muzeu Pușkin."
+        },
+        {
+          "id": "cathedrals",
+          "title": "Catedrale și mănăstiri",
+          "content": "Catedrala Nașterea Domnului și clopotnița sa domină piața centrală, în timp ce mănăstirile Căpriana și Hîncu fac excursii ușoare de o jumătate de zi în afara orașului pentru iubitorii patrimoniului ortodox."
+        },
+        {
+          "id": "markets",
+          "title": "Piețe și mâncare",
+          "content": "Piața Centrală este locul unde poți gusta produse locale, plăcinte, brânzeturi și rachiu."
+        },
+        {
+          "id": "wine",
+          "title": "Experiențe cu vin",
+          "content": "Moldova este una dintre marile țări ale vinului. Cramele subterane precum Cricova și Mileștii Mici pot fi vizitate în tururi ghidate din Chișinău, iar multe baruri de vin din oraș servesc soiuri autohtone precum Fetească Neagră și Rară Neagră."
+        }
       ],
       "relatedTitle": "Mai multe ghiduri",
       "related": [
-        { "title": "Grădina Publică Ștefan cel Mare — Hartă și intrări", "desc": "Intrări, trasee pietonale și cum ajungi la parc.", "href": "/park-map" },
-        { "title": "Parcuri în Chișinău", "desc": "Compară principalele parcuri ale orașului.", "href": "/parks-in-chisinau" },
-        { "title": "Istoria parcului", "desc": "Cum a fost creat cel mai vechi parc din Chișinău.", "href": "/park-history" }
+        {
+          "title": "Grădina Publică Ștefan cel Mare — Hartă și intrări",
+          "desc": "Intrări, trasee pietonale și cum ajungi la parc.",
+          "href": "/park-map"
+        },
+        {
+          "title": "Parcuri în Chișinău",
+          "desc": "Compară principalele parcuri ale orașului.",
+          "href": "/parks-in-chisinau"
+        },
+        {
+          "title": "Istoria parcului",
+          "desc": "Cum a fost creat cel mai vechi parc din Chișinău.",
+          "href": "/park-history"
+        }
+      ],
+      "faq": [
+        [
+          "De unde încep dacă am doar o oră?",
+          "Rezervă cam 20 de minute pentru grădină și păstrează restul pentru traversare și Piața Catedralei. Dacă ajungi întâi la arc, parcurge traseul invers și încheie plimbarea pe o bancă în parc."
+        ],
+        [
+          "Catedrala și busturile scriitorilor se află în același parc?",
+          "Sunt în două spații verzi diferite. Caută pe hartă Aleea Clasicilor pentru busturi și Parcul Catedralei pentru biserică. Folosește trecerile de pietoni marcate."
+        ],
+        [
+          "Ce merită să observ la arc?",
+          "De pe trotuar, caută un unghi din care clopotnița se vede încadrată de arc. Mergi spre clopotniță și privește înapoi ca să vezi cum marchează arcul intrarea în ansamblu."
+        ],
+        [
+          "Ce pot vedea dacă e închisă Catedrala?",
+          "Din piață poți vedea cupola și clopotnița separată de biserică. Dacă se ține o slujbă, lasă vizita în interior pentru mai târziu."
+        ],
+        [
+          "Unde mă opresc dacă plouă?",
+          "Muzeul Național de Istorie a Moldovei se află pe strada 31 August 1989. Verifică programul și ora ultimei intrări înainte să pleci din grădină."
+        ],
+        [
+          "Pot ajunge și la o vinărie în aceeași dimineață?",
+          "Calculează timpul de drum dus-întors pornind de la ora rezervată pentru turul beciurilor. Dacă rămâne puțin timp, limitează plimbarea la grădină și lasă lacul pentru altă zi."
+        ]
       ]
     },
     "parks": {

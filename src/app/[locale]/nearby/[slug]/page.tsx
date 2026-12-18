@@ -1,5 +1,5 @@
 import { hasLocale } from 'next-intl';
-import { setRequestLocale } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Header from '@/components/Header';
@@ -24,9 +24,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const place = findPlace(slug);
   if (!place) notFound();
 
+  const alley = slug === 'alley-of-classics'
+    ? await getTranslations({ locale, namespace: 'topics.alley' })
+    : null;
   const copy = place.copy[locale];
-  const title = `${copy.name} | Chișinău`;
-  const description = copy.highlight;
+  const title = alley?.('title') ?? `${copy.name} | Chișinău`;
+  const description = alley?.('highlight') ?? copy.highlight;
   const alternates = buildAlternates(placePath(slug), locale);
   return {
     title,
@@ -45,6 +48,9 @@ export default async function PlacePage({ params }: Props) {
   setRequestLocale(locale);
 
   const t = labels[locale];
+  const alley = slug === 'alley-of-classics'
+    ? await getTranslations({ locale, namespace: 'topics.alley' })
+    : null;
   const copy = place.copy[locale];
   const links = mapLinks(place, locale);
   const g = guideLabels[locale];
@@ -54,6 +60,7 @@ export default async function PlacePage({ params }: Props) {
   const approach = copy.route ?? t.areas[place.area];
   const faq = [
     [copy.detailQuestion, copy.highlight],
+    ...(alley ? [[alley('question'), alley('answer')]] : []),
     [copy.viewQuestion, copy.photo],
     [t.planningQuestion(copy.name), copy.visit],
     [g.timeQuestion, t.time[place.access]],
@@ -61,7 +68,7 @@ export default async function PlacePage({ params }: Props) {
   ];
   const sections = [
     [g.history, copy.historyDetail ?? copy.history],
-    [t.highlight, copy.highlight],
+    [t.highlight, alley?.('highlight') ?? copy.highlight],
     [t.route, copy.route ?? t.areas[place.area]],
     [t.visit, copy.visit],
     [t.photo, copy.photo],

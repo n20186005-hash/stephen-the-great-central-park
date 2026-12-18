@@ -352,22 +352,86 @@
     "subtitle": "Practical guides to the park and the city around it."
   },
   "topics": {
+    "alley": {
+      "title": "Alley of Classics in Chișinău | Writers in Central Park",
+      "highlight": "Look for storyteller Ion Creangă and historian Dimitrie Cantemir on the Alley of Classics in Stephen the Great Central Park. Both busts predate the 1958 opening.",
+      "question": "Why do some busts date from before the alley opened?",
+      "answer": "The busts of Creangă and Cantemir were installed in 1957. The walk opened in 1958 with twelve portraits. Pushkin’s bust dates back to 1885."
+    },
     "thingsToDo": {
-      "title": "Things to Do in Chișinău",
-      "description": "A practical Chișinău travel guide: top attractions, parks, museums, cathedrals, markets and wine experiences in Moldova's capital.",
-      "intro": "Chișinău, the capital of Moldova, is a compact, walkable city built around green boulevards and Soviet-era architecture. Most visitors base themselves in the centre, where Stephen the Great Central Park sits at the heart of the city. From here you can reach museums, cathedrals, markets and wine bars on foot or by a short trolleybus ride.",
+      "title": "Things to Do in Chișinău on Foot | Central Park to the Cathedral",
+      "description": "Walk from Stephen the Great Central Park to the Triumphal Arch and Nativity Cathedral. Find the writers’ busts and choose a museum or lakeside detour.",
+      "intro": "Start at the bronze statue of Stephen the Great on the boulevard. Step into the garden for the Alley of Classics, then return to the statue. From here, head towards the white Triumphal Arch and look through its opening for the cathedral bell tower.",
       "sections": [
-        { "id": "parks", "title": "Parks & green spaces", "content": "Compare the lakeside paths at Valea Morilor with the tree collection at Dendrarium and the lakes at La Izvor. Check each place’s access arrangements separately." },
-        { "id": "museums", "title": "Museums & history", "content": "The National Museum of History is on 31 August 1989 Street. Compare its historical galleries with the collections at the National Museum of Ethnography and Natural History and the Pushkin House-Museum." },
-        { "id": "cathedrals", "title": "Cathedrals & monasteries", "content": "The Nativity Cathedral and its belfry dominate the central square, while the nearby Căpriana and Hîncu monasteries make easy half-day trips outside the city for those interested in Orthodox heritage." },
-        { "id": "markets", "title": "Markets & food", "content": "The Central Market (Piața Centrală) is the place to taste local produce, plăcinte (pastries), cheeses and brandy. Pair it with a walk along the pedestrianised stretch of Ștefan cel Mare Boulevard for cafés and people-watching." },
-        { "id": "wine", "title": "Wine experiences", "content": "Moldova is one of the world's great wine countries. Underground cellars such as Cricova and Milestii Mici can be visited on guided tours from Chișinău, and many city wine bars pour indigenous varieties like Fetească Neagră and Rară Neagră." }
+        {
+          "id": "parks",
+          "title": "Parks & green spaces",
+          "content": "Compare the lakeside paths at Valea Morilor with the tree collection at Dendrarium and the lakes at La Izvor. Check each place’s access arrangements separately."
+        },
+        {
+          "id": "museums",
+          "title": "Museums & history",
+          "content": "The National Museum of History is on 31 August 1989 Street. Compare its historical galleries with the collections at the National Museum of Ethnography and Natural History and the Pushkin House-Museum."
+        },
+        {
+          "id": "cathedrals",
+          "title": "Cathedrals & monasteries",
+          "content": "The Nativity Cathedral and its belfry dominate the central square, while the nearby Căpriana and Hîncu monasteries make easy half-day trips outside the city for those interested in Orthodox heritage."
+        },
+        {
+          "id": "markets",
+          "title": "Markets & food",
+          "content": "The Central Market (Piața Centrală) is the place to taste local produce, plăcinte (pastries), cheeses and brandy."
+        },
+        {
+          "id": "wine",
+          "title": "Wine experiences",
+          "content": "Moldova is one of the world's great wine countries. Underground cellars such as Cricova and Milestii Mici can be visited on guided tours from Chișinău, and many city wine bars pour indigenous varieties like Fetească Neagră and Rară Neagră."
+        }
       ],
       "relatedTitle": "More guides",
       "related": [
-        { "title": "Stephen the Great Central Park — Map & Entrances", "desc": "Entrances, walking routes and how to get to the park.", "href": "/park-map" },
-        { "title": "Parks in Chișinău", "desc": "Compare the city's main parks and pick the right one.", "href": "/parks-in-chisinau" },
-        { "title": "Park History", "desc": "How the oldest park in Chișinău was created.", "href": "/park-history" }
+        {
+          "title": "Stephen the Great Central Park — Map & Entrances",
+          "desc": "Entrances, walking routes and how to get to the park.",
+          "href": "/park-map"
+        },
+        {
+          "title": "Parks in Chișinău",
+          "desc": "Compare the city's main parks and pick the right one.",
+          "href": "/parks-in-chisinau"
+        },
+        {
+          "title": "Park History",
+          "desc": "How the oldest park in Chișinău was created.",
+          "href": "/park-history"
+        }
+      ],
+      "faq": [
+        [
+          "Where should I start if I have only an hour?",
+          "Allow roughly 20 minutes for the garden and save the rest for the crossing and the cathedral square. If you arrive at the arch first, reverse the walk and finish on a bench in the park."
+        ],
+        [
+          "Are the cathedral and the writers’ busts in the same park?",
+          "They are in two separate green spaces. Use Aleea Clasicilor for the busts and Parcul Catedralei for the cathedral. Follow marked crossings between them."
+        ],
+        [
+          "What should I look for at the arch?",
+          "Find a spot on the pavement where the arch frames the belfry. Walk towards the tower and turn back to see how the arch marks the entrance to the cathedral grounds."
+        ],
+        [
+          "What if the cathedral is closed?",
+          "You can still compare the detached bell tower with the cathedral dome from the square. Leave the interior for another visit if a service is in progress."
+        ],
+        [
+          "Which stop works best in the rain?",
+          "For an indoor stop, head to the National Museum of History on Strada 31 August 1989. Check opening hours and last admission before leaving the garden."
+        ],
+        [
+          "Can I fit a winery into the same morning?",
+          "Plan the cellar visit around a confirmed tour time and transport both ways. If the gap is short, keep the city walk to the garden and leave the lake for another day."
+        ]
       ]
     },
     "parks": {

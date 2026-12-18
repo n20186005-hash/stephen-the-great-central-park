@@ -13,7 +13,7 @@ type TopicKey = keyof typeof TOPIC_PATHS;
 type TopicPath = (typeof TOPIC_PATHS)[TopicKey];
 
 const topicPlaces: Record<TopicKey, string[]> = {
-  thingsToDo: ['triumphal-arch', 'city-hall', 'national-history-museum'],
+  thingsToDo: ['stephen-monument', 'alley-of-classics', 'triumphal-arch', 'nativity-cathedral', 'city-hall', 'national-history-museum'],
   parks: ['cathedral-square', 'valea-morilor', 'dendrarium', 'la-izvor'],
   parkHistory: ['stephen-monument', 'alley-of-classics'],
   parkMap: ['nativity-cathedral', 'national-history-museum'],
@@ -35,6 +35,7 @@ export default async function TopicPage({
     description: string;
     intro: string;
     sections: { id: string; title: string; content: string }[];
+    faq?: [string, string][];
     relatedTitle: string;
     related: { title: string; desc: string; href: TopicPath }[];
   };
@@ -103,7 +104,7 @@ export default async function TopicPage({
             {topic.intro}
           </p>
 
-          {topicKey === 'parkMap' && (
+          {(topicKey === 'parkMap' || topicKey === 'thingsToDo') && (
             <a href={PARK_MAP} className={`mb-8 inline-block ${textLink}`}>{labelsForLocale.showMap}</a>
           )}
 
@@ -123,6 +124,20 @@ export default async function TopicPage({
               </div>
             ))}
           </div>
+
+          {topic.faq && (
+            <section className="mt-10">
+              <h2 className="mb-4 font-display text-2xl font-semibold">{labelsForLocale.faq}</h2>
+              <dl className="space-y-4">
+                {topic.faq.map(([question, answer]) => (
+                  <div key={question}>
+                    <dt className="font-semibold">{question}</dt>
+                    <dd style={{ color: 'var(--text-secondary)' }}>{answer}</dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
+          )}
 
           <div className="mt-14 rounded-xl p-6 sm:p-8" style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}>
             <h2 className="font-display text-xl font-semibold mb-5" style={{ color: 'var(--text-primary)' }}>
